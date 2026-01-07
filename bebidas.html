@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Bebidas | Lua Cheia</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="topo">
+    <h1>🌙 Lua Cheia</h1>
+
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+  </div>
+
+  <nav id="menu">
+    <a href="index.html">Início</a>
+    <a href="refeicoes.html">Refeições</a>
+    <a href="petiscos.html">Petiscos</a>
+    <a href="caldos.html">Caldos</a>
+    <a href="saladas.html">Saladas</a>
+    <a href="bebidas.html">Bebidas</a>
+    <a href="porcoes.html">Porções</a>
+    <a href="acai.html">Açaí do Joca</a>
+    <a href="carrinho.html">🛒 Carrinho</a>
+  </nav>
+</header>
+
+
+<main>
+
+<h2>💧 Águas</h2>
+<div class="card"><span>Água sem gás</span><button onclick="adicionar('Água sem gás',5)">Adicionar</button></div>
+<div class="card"><span>Água com gás</span><button onclick="adicionar('Água com gás',6)">Adicionar</button></div>
+
+<h2>🥤 Refrigerantes</h2>
+<div class="card"><span>Refrigerante lata</span><button onclick="adicionar('Refrigerante lata',8)">Adicionar</button></div>
+<div class="card"><span>Guaraná 1L</span><button onclick="adicionar('Guaraná 1L',0)">Adicionar</button></div>
+<div class="card"><span>H2OH</span><button onclick="adicionar('H2OH',0)">Adicionar</button></div>
+
+<h2>🥥 Sucos & Coco</h2>
+<div class="card"><span>Água de Coco</span><button onclick="adicionar('Água de Coco',8)">Adicionar</button></div>
+<div class="card"><span>Suco Natural</span><button onclick="adicionar('Suco Natural',12)">Adicionar</button></div>
+<div class="card"><span>Suco em Lata</span><button onclick="adicionar('Suco em Lata',0)">Adicionar</button></div>
+
+<h2>⚡ Energéticos</h2>
+<div class="card"><span>Red Bull / Energético</span><button onclick="adicionar('Energético',15)">Adicionar</button></div>
+
+<h2>🍹 Coquetéis / Drinks</h2>
+<div class="card"><span>Caipirinha</span><button onclick="adicionar('Caipirinha',18)">Adicionar</button></div>
+<div class="card"><span>Capifruta</span><button onclick="adicionar('Capifruta',25)">Adicionar</button></div>
+<div class="card"><span>Capifruta Mista</span><button onclick="adicionar('Capifruta Mista',25)">Adicionar</button></div>
+<div class="card"><span>Caipiroska</span><button onclick="adicionar('Caipiroska',20)">Adicionar</button></div>
+<div class="card"><span>Piña Colada</span><button onclick="adicionar('Piña Colada',25)">Adicionar</button></div>
+<div class="card"><span>Capilua Lua Cheia</span><button onclick="adicionar('Capilua Lua Cheia',35)">Adicionar</button></div>
+<div class="card"><span>Drink de Melancia</span><button onclick="adicionar('Drink de Melancia',35)">Adicionar</button></div>
+<div class="card"><span>Gin Tônica</span><button onclick="adicionar('Gin Tônica',35)">Adicionar</button></div>
+<div class="card"><span>Aperol Spritz</span><button onclick="adicionar('Aperol Spritz',35)">Adicionar</button></div>
+
+<h2>🥃 Destilados</h2>
+<div class="card"><span>Whisky</span><button onclick="adicionar('Whisky',15)">Adicionar</button></div>
+<div class="card"><span>Cachaça</span><button onclick="adicionar('Cachaça',8)">Adicionar</button></div>
+<div class="card"><span>Conhaque</span><button onclick="adicionar('Conhaque',12)">Adicionar</button></div>
+<div class="card"><span>Vodka</span><button onclick="adicionar('Vodka',12)">Adicionar</button></div>
+<div class="card"><span>PTU</span><button onclick="adicionar('PTU',5)">Adicionar</button></div>
+<div class="card"><span>Gin</span><button onclick="adicionar('Gin',15)">Adicionar</button></div>
+<div class="card"><span>Campari</span><button onclick="adicionar('Campari',12)">Adicionar</button></div>
+<div class="card"><span>Amperol</span><button onclick="adicionar('Amperol',15)">Adicionar</button></div>
+
+</main>
+
+</body>
+</html>
